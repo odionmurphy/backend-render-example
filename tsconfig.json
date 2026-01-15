@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    // note: bundler can interfere with building, so keep settings minimal
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "strict": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true
+  },
+  "include": ["server.ts"]
+}
+
